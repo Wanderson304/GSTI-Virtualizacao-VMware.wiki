@@ -1,0 +1,17 @@
+**Certificações**
+
+**VMware Certified Technical Associate**
+
+[???]() <br>
+[???]() <br>
+[???]() <br>
+
+**VMware Certified Professional**
+
+[???]() <br>
+[???]() <br>
+[???]() <br>
+
+**Outros**
+
+[???]() <br>
