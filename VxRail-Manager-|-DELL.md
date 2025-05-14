@@ -1,6 +1,6 @@
 **VxRail Manager | DELL**
 
-[O que é VxRail Manager](https://www.youtube.com/watch?v=7AZO7DROhXE) <br>
+[O que é VxRail Manager ?](https://www.youtube.com/watch?v=7AZO7DROhXE) <br>
 
 [Site do produto - I](https://www.dell.com/pt-br/dt/converged-infrastructure/vxrail/vxrail-hyperconverged-infrastructure.htm) <br>
 [Site do produto - II](https://www.dell.com/pt-br/dt/converged-infrastructure/vxrail/index.htm#tab0=0&tab1=0) <br>
