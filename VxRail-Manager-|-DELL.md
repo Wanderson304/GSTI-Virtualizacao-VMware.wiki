@@ -8,6 +8,7 @@
 
 01 - [VCE VXRail Appliance Administration and Management](https://www.youtube.com/watch?v=vq69jaZlhkU) <br>
 02 - [Webinar Hiperconvergência VxRail & VMware Cloud Foundation](https://www.youtube.com/watch?v=4KSDR8TrLM8) <br>
+02 - [VMware Cloud Foundation with Tanzu on VxRail – simple path to modern apps and the hybrid cloud](https://www.youtube.com/watch?v=dYbNs0WzjPg&list=PL2nlzNk2-VMEneUbaU2iqtzHexJxAGbHD&index=50) <br>
 03 - [Como planejar a implementação do VxRail](https://www.dell.com/support/contents/pt-br/videos/videoplayer/como-planejar-a-implementa%C3%A7%C3%A3o-do-vxrail/1710762632287335586) <br>
 03 - [Want to Master VxRail? ](https://www.youtube.com/watch?v=6pB743Rbd3g&list=PLkocFZe--iASdnr56CNOYHdE9cKtItj6N) <br>
 04 - [Learning about the VxRail Advantage](https://www.youtube.com/watch?v=KqrTekd2r2s&list=PL2nlzNk2-VMHZAD-0xNYuP9B2Kmahr8zh) <br>
