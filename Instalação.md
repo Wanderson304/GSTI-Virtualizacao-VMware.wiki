@@ -6,4 +6,4 @@
 
 **Outros**
 
-[Acessar modo Shell](https://community.broadcom.com/vmware-cloud-foundation/discussion/cannot-complete-login-due-to-an-incorrect-username-or-password) br>
+[Acessar modo Shell](https://community.broadcom.com/vmware-cloud-foundation/discussion/cannot-complete-login-due-to-an-incorrect-username-or-password) <br>
