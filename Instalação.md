@@ -1,4 +1,4 @@
 **Instalação**
 
 [Instalação Vmware ESXI 7.0 | Passo a passo instalação e configuração de Rede](https://www.youtube.com/watch?v=MbPLIVShhNE) - [[2022]] <br>
-[Instalar um Servidor de Virtualização com o ESXi](https://www.youtube.com/watch?v=eb5mK2PHsoA) -[[2024]] <br>
+[Instalar um Servidor de Virtualização com o ESXi](https://www.youtube.com/watch?v=eb5mK2PHsoA) - [[2024]] <br>
