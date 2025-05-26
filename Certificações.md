@@ -12,6 +12,12 @@
 [???]() <br>
 [???]() <br>
 
+**VMware Certified Technical Associate**
+
+[???]() <br>
+[???]() <br>
+[???]() <br>
+
 **VMware Certified Professional**
 
 [???]() <br>
