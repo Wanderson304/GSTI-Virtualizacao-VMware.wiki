@@ -8,6 +8,7 @@ Associado a [Hardware](https://github.com/Wanderson304/GSTI-Hardware/wiki/Op%C3%
 [Site do produto - II](https://www.dell.com/pt-br/dt/converged-infrastructure/vxrail/index.htm#tab0=0&tab1=0) <br>
 [Doc Geral](https://www.dell.com/pt-br/dt/converged-infrastructure/vxrail/vxrail-hyperconverged-infrastructure.htm) <br>
 
+00 - [Avaliação do VxRAIL da Dell EMC](https://www.youtube.com/watch?v=P4xMTn_iwC8) <br>
 01 - [VCE VXRail Appliance Administration and Management](https://www.youtube.com/watch?v=vq69jaZlhkU) <br>
 02 - [Webinar Hiperconvergência VxRail & VMware Cloud Foundation](https://www.youtube.com/watch?v=4KSDR8TrLM8) <br>
 02 - [VMware Cloud Foundation with Tanzu on VxRail – simple path to modern apps and the hybrid cloud](https://www.youtube.com/watch?v=dYbNs0WzjPg&list=PL2nlzNk2-VMEneUbaU2iqtzHexJxAGbHD&index=50) <br>
