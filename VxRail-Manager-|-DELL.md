@@ -2,6 +2,7 @@
 
 Associado a [Hardware](https://github.com/Wanderson304/GSTI-Hardware/wiki/Op%C3%A7%C3%B5es-de-servidores-para-lab) <br>
 
+[Site do produto](https://www.dell.com/pt-br/dt/converged-infrastructure/vxrail/index.htm#tab0=0&tab1=0) <br>
 [Doc geral VxRail](https://www.dell.com/support/product-details/pt-br/product/vxrail-software/docs) <br>
 
 [O que é VxRail Manager ?](https://www.youtube.com/watch?v=7AZO7DROhXE) <br>
