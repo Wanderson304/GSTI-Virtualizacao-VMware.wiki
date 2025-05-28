@@ -1,6 +1,7 @@
 **Certificações**
 
-[GUIA DE CERTIFICAÇÃOES](https://www.broadcom.com/support/education/vmware/certification) <br><br>
+[GUIA DE CERTIFICAÇÃOES](https://www.broadcom.com/support/education/vmware/certification) <br>
+[Caminho de Certificação em Virtualização de Data Center](https://www.broadcom.com/support/education/vmware/certification/vcap-dcv-deploy) <br>
 
 **VCTA-DCV - VMware Certified Technical Associate - Data Center Virtualization**
 
@@ -13,13 +14,19 @@
 [???]() <br>
 [???]() <br>
 
-**VMware Certified Professional**
+**VCP-DCV - VMware vSphere Foundation Administrator**
+
+[???]() <br>
+[???]() <br>
+[???]() <br>
+
+**VCP-DCV -  VMware Certified Professional - Data Center Virtualization**
 
 [Simulado I](https://www.youtube.com/watch?v=MMqkJFpnWW8&list=PLaasdM1C_mDlDVuzG5LE4g11-Qn_Vj-D4) <br>
 [???]() <br>
 [???]() <br>
 
-**VMware Certified Design Expert**
+**VCAP-DCV Design - VMware Certified Advanced Professional - Data Center Virtualization Design
 
 [???]() <br>
 [???]() <br>
