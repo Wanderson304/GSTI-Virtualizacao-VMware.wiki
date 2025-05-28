@@ -5,6 +5,7 @@
 
 **VCTA-DCV - VMware Certified Technical Associate - Data Center Virtualization**
 
+[Simulado I](https://www.udemy.com/course/certificacao-vmware-professional-vcta-dcv-simulados-2024/?srsltid=AfmBOortktGmjAOm47-rnay7DPzvhdhWBNvS7SRODVNmCxXO8YwxoJRA&couponCode=2021PM25) <br>
 [???]() <br>
 [???]() <br>
 
@@ -18,7 +19,6 @@
 
 [Simulado I](https://www.youtube.com/watch?v=MMqkJFpnWW8&list=PLaasdM1C_mDlDVuzG5LE4g11-Qn_Vj-D4) <br>
 [Simulado II](https://www.udemy.com/course/simulado-para-certificacao-vmware-data-center-virtualization/?srsltid=AfmBOoqmE_nrsdJm-uSJR5Q9GG3XK6RwUZBH-d_pLSn2VFGV1saVONmT&couponCode=2021PM25) <br>
-[Simulado III](https://www.udemy.com/course/certificacao-vmware-professional-vcta-dcv-simulados-2024/?srsltid=AfmBOortktGmjAOm47-rnay7DPzvhdhWBNvS7SRODVNmCxXO8YwxoJRA&couponCode=2021PM25) <br>
 
 **VCP-VVF Admin - VMware vSphere Foundation Administrator**
 
