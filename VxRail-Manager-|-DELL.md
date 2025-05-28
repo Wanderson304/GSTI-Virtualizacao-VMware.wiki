@@ -8,7 +8,7 @@ Associado a [Hardware](https://github.com/Wanderson304/GSTI-Hardware/wiki/Op%C3%
 [Doc geral Sistema VxRail](https://www.dell.com/support/product-details/pt-br/product/vxrail-software/docs) <br>
 [Doc Geral Servidor PowerEdge](https://www.dell.com/pt-br/dt/converged-infrastructure/vxrail/vxrail-hyperconverged-infrastructure.htm) <br>
 
-Obs: O VxRail é uma solução que roda em  servidores PowerEdge com capacidade de HCI (hyperconvergence)
+[[Obs:]] O VxRail é uma solução que roda em  servidores PowerEdge com capacidade de HCI (hyperconvergence)
 
 00 - [O que é VxRail Manager ?](https://www.youtube.com/watch?v=7AZO7DROhXE) <br>
 00 - [Avaliação do VxRAIL da Dell EMC](https://www.youtube.com/watch?v=P4xMTn_iwC8) <br>
