@@ -26,7 +26,7 @@
 [???]() <br>
 [???]() <br>
 
-**VCAP-DCV Design - VMware Certified Advanced Professional - Data Center Virtualization Design
+**VCAP-DCV Design - VMware Certified Advanced Professional - Data Center Virtualization Design**
 
 [???]() <br>
 [???]() <br>
