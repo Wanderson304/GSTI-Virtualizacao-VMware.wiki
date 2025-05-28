@@ -10,6 +10,7 @@ Associado a [Hardware](https://github.com/Wanderson304/GSTI-Hardware/wiki/Op%C3%
 
 [[Obs:]] O VxRail é uma solução que roda em  servidores PowerEdge com capacidade de HCI (hyperconvergence)
 
+00 - [O que é Hiperconvergência?](https://www.youtube.com/watch?v=w1zC6gsn3rc) <br>
 00 - [O que é VxRail Manager ?](https://www.youtube.com/watch?v=7AZO7DROhXE) <br>
 00 - [Avaliação do VxRAIL da Dell EMC](https://www.youtube.com/watch?v=P4xMTn_iwC8) <br>
 01 - [VCE VXRail Appliance Administration and Management](https://www.youtube.com/watch?v=vq69jaZlhkU) <br>
