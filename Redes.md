@@ -9,3 +9,4 @@
 **Outros**
 
 [Como configurar o VMkernel NICs](https://www.youtube.com/watch?v=WprmB1cbndQ&list=PLHp04fF85c-iK9j16mpjLb8cnOvaqMVFb&index=17) <br>
+[Melhor configuração de rede Default/TCP](https://www.youtube.com/watch?v=EMLLosNVR7k&list=PLHp04fF85c-iK9j16mpjLb8cnOvaqMVFb&index=19) - [[top]] <br>
